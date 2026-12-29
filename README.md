@@ -10,30 +10,33 @@ This repository holds the installers and updates.
 
 Get the [latest release](https://github.com/Tiny-Shipyard/callship/releases/latest).
 
-| System                                     | File        |
-| ------------------------------------------ | ----------- |
-| macOS 15 or later, Apple silicon and Intel | `…-mac.dmg` |
+| System                                     | File                  |
+| ------------------------------------------ | --------------------- |
+| macOS 15 or later, Apple silicon and Intel | `…-mac.dmg`           |
+| Windows 10 (22H2) or 11, 64-bit            | `…-windows-setup.exe` |
 
-There is no version for Windows or Ubuntu yet. On Intel Macs the app is new: so far it has been tested only in emulation, not on a real Intel Mac.
+The version for Windows is the first one, and nobody has tried it on a real computer yet, so expect bugs. On Intel Macs the app is new too: so far it has been tested only in emulation, not on a real Intel Mac.
 
 ## Requirements
 
 - A Claude or ChatGPT subscription and its command-line tool, Claude Code or Codex. A local model in Ollama works too
-- For speech, a Whisper model that the app downloads and runs on your Mac, or your own ElevenLabs key
+- For speech, a Whisper model that the app downloads and runs on your computer, or your own ElevenLabs key
 - Google Chrome, if you want it to read the page you have open or to show who is speaking on a call. You add a small Callship extension once, and the app shows how
 
 ## Install
 
-Open the `.dmg` and drag Callship to Applications. Don't run it from the disk image: it can't update itself there. macOS asks for the microphone, the computer's sound and screen recording when the app first needs them.
+**macOS.** Open the `.dmg` and drag Callship to Applications. Don't run it from the disk image: it can't update itself there. macOS asks for the microphone, the computer's sound and screen recording when the app first needs them.
+
+**Windows.** Run the installer. It isn't signed: if Windows warns about an unknown publisher, click **More info**, then **Run anyway**. On Windows N, install Microsoft's free Media Feature Pack first.
 
 ## Updates
 
-The app looks for a new version when it starts and every hour, and downloads it in the background, but never during a talk. It installs the update when you close the app, or right away if you click **Update** at the bottom of the menu. To check by hand, click the version number there.
+The app looks for a new version when it starts and every hour, and downloads it in the background, but never during a talk. On a Mac it installs the update when you close the app, or right away if you click **Update** at the bottom of the menu. On Windows it installs only when you click **Update**. To check by hand, click the version number there.
 
 ## Where your data goes
 
-- Recordings, transcripts and settings stay on your Mac
-- What was said, the names of the people who said it, the screenshots and the text and code of the open page go to the model you chose. With Ollama they stay on your Mac
-- The sound stays on your Mac with Whisper. With ElevenLabs it goes to them
+- Recordings, transcripts and settings stay on your computer
+- What was said, the names of the people who said it, the screenshots and the text and code of the open page go to the model you chose. With Ollama they stay on your computer
+- The sound stays on your computer with Whisper. With ElevenLabs it goes to them
 
 Recording a call may need everyone's consent where you live, so tell people before you start.
