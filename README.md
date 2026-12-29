@@ -14,13 +14,14 @@ Get the [latest release](https://github.com/Tiny-Shipyard/callship/releases/late
 | ------------------------------------------ | --------------------- |
 | macOS 15 or later, Apple silicon and Intel | `…-mac.dmg`           |
 | Windows 10 (22H2) or 11, 64-bit            | `…-windows-setup.exe` |
+| Ubuntu 24.04 or later, 64-bit              | `…-ubuntu.deb`        |
 
-The version for Windows is the first one, and nobody has tried it on a real computer yet, so expect bugs. On Intel Macs the app is new too: so far it has been tested only in emulation, not on a real Intel Mac.
+The versions for Windows and Ubuntu are the first ones, and nobody has tried them on a real computer yet, so expect bugs. The Ubuntu one can't see your screen yet. On Intel Macs the app is new too: so far it has been tested only in emulation, not on a real Intel Mac.
 
 ## Requirements
 
 - A Claude or ChatGPT subscription and its command-line tool, Claude Code or Codex. A local model in Ollama works too
-- For speech, a Whisper model that the app downloads and runs on your computer, or your own ElevenLabs key
+- For speech, a Whisper model that the app downloads and runs on your computer, or your own ElevenLabs key. On Ubuntu only ElevenLabs works for now
 - Google Chrome, if you want it to read the page you have open or to show who is speaking on a call. You add a small Callship extension once, and the app shows how
 
 ## Install
@@ -29,9 +30,11 @@ The version for Windows is the first one, and nobody has tried it on a real comp
 
 **Windows.** Run the installer. It isn't signed: if Windows warns about an unknown publisher, click **More info**, then **Run anyway**. On Windows N, install Microsoft's free Media Feature Pack first.
 
+**Ubuntu.** Open a terminal in the folder with the file and run `sudo apt install ./` followed by the file name.
+
 ## Updates
 
-The app looks for a new version when it starts and every hour, and downloads it in the background, but never during a talk. On a Mac it installs the update when you close the app, or right away if you click **Update** at the bottom of the menu. On Windows it installs only when you click **Update**. To check by hand, click the version number there.
+The app looks for a new version when it starts and every hour, and downloads it in the background, but never during a talk. On a Mac it installs the update when you close the app, or right away if you click **Update** at the bottom of the menu. On Windows it installs only when you click **Update**. The Ubuntu version doesn't update itself: download the new one here. To check by hand, click the version number there.
 
 ## Where your data goes
 
