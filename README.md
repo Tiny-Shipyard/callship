@@ -16,7 +16,7 @@ Get the [latest release](https://github.com/Tiny-Shipyard/callship/releases/late
 | Windows 10 (22H2) or 11, 64-bit            | `…-windows-setup.exe` |
 | Ubuntu 24.04 or later, 64-bit              | `…-ubuntu.deb`        |
 
-The versions for Windows and Ubuntu are the first ones, and nobody has tried them on a real computer yet, so expect bugs. The Ubuntu one can't see your screen yet. On Intel Macs the app is new too: so far it has been tested only in emulation, not on a real Intel Mac.
+The versions for Windows and Ubuntu are new, and nobody has tried them on a real computer yet, so expect bugs. The Ubuntu one can't see your screen yet. On Intel Macs the app is new too: so far it has been tested only in emulation, not on a real Intel Mac.
 
 ## Requirements
 
